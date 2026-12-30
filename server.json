@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.sysruna/siftdex",
+  "title": "Sysruna siftdex",
+  "description": "Permissive HTML-to-Markdown extractor, SSRF firewall, prompt-injection pre-screener, 100-line...",
+  "version": "0.2.2",
+  "websiteUrl": "https://www.sysruna.com/oss/siftdex",
+  "repository": {
+    "url": "https://github.com/Sysruna/siftdex",
+    "source": "github",
+    "id": "1515944898"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "http://127.0.0.1:8802/mcp"
+    }
+  ]
+}
