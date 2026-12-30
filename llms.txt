@@ -21,3 +21,7 @@
 - Contracts: byte-pinned Draft 2020-12 `schemas/contracts/` (`v0.2.2`)
 - Error envelope: RFC 9457 Problem Details (`urn:x-sysruna:problem:siftdex/...`)
 - Verification: `python3 tools/verify_contracts.py && python3 tools/verify_license_zones.py && python3 -m unittest discover -s tests -v`
+
+## Stage-1 FactScan Incubation (`siftdex.factscan`)
+- `siftdex_factscan_artifact` (`POST /v1/factscan/scan`) — Provenance-first citation DAG, KR/US Primary-Source Diff & C2PA matrix (`headline_only` storage, Fail-Closed outage handling)
+- `siftdex_factscan_search` (`POST /v1/factscan/search`) — Headline-only evidence ledger query

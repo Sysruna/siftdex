@@ -1,0 +1,20 @@
+{
+  "pack_id": "kr",
+  "version": "0.1.0",
+  "jurisdiction": "KR",
+  "sources": [
+    { "domain": "korea.kr", "tier": "tier0_official", "organization": "Republic of Korea Policy Briefing", "language": "ko" },
+    { "domain": "moef.go.kr", "tier": "tier0_official", "organization": "Ministry of Economy and Finance", "language": "ko" },
+    { "domain": "motie.go.kr", "tier": "tier0_official", "organization": "Ministry of Trade, Industry and Energy", "language": "ko" },
+    { "domain": "msit.go.kr", "tier": "tier0_official", "organization": "Ministry of Science and ICT", "language": "ko" },
+    { "domain": "fsc.go.kr", "tier": "tier0_official", "organization": "Financial Services Commission", "language": "ko" },
+    { "domain": "bok.or.kr", "tier": "tier0_official", "organization": "Bank of Korea", "language": "ko" },
+    { "domain": "kostat.go.kr", "tier": "tier0_official", "organization": "Statistics Korea", "language": "ko" },
+    { "domain": "nec.go.kr", "tier": "tier0_official", "organization": "National Election Commission", "language": "ko" },
+    { "domain": "scourt.go.kr", "tier": "tier0_official", "organization": "Supreme Court of Korea", "language": "ko" },
+    { "domain": "kdca.go.kr", "tier": "tier0_official", "organization": "Korea Disease Control and Prevention Agency", "language": "ko" },
+    { "domain": "yna.co.kr", "tier": "tier1_wire", "organization": "Yonhap News Agency", "language": "ko" },
+    { "domain": "newsis.com", "tier": "tier1_wire", "organization": "Newsis", "language": "ko" },
+    { "domain": "news1.kr", "tier": "tier1_wire", "organization": "News1 Korea", "language": "ko" }
+  ]
+}

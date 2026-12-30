@@ -1,0 +1,19 @@
+{
+  "pack_id": "us",
+  "version": "0.1.0",
+  "jurisdiction": "US",
+  "sources": [
+    { "domain": "whitehouse.gov", "tier": "tier0_official", "organization": "The White House", "language": "en" },
+    { "domain": "treasury.gov", "tier": "tier0_official", "organization": "U.S. Department of the Treasury", "language": "en" },
+    { "domain": "sec.gov", "tier": "tier0_official", "organization": "U.S. Securities and Exchange Commission", "language": "en" },
+    { "domain": "federalreserve.gov", "tier": "tier0_official", "organization": "Board of Governors of the Federal Reserve System", "language": "en" },
+    { "domain": "bls.gov", "tier": "tier0_official", "organization": "U.S. Bureau of Labor Statistics", "language": "en" },
+    { "domain": "fda.gov", "tier": "tier0_official", "organization": "U.S. Food and Drug Administration", "language": "en" },
+    { "domain": "cdc.gov", "tier": "tier0_official", "organization": "Centers for Disease Control and Prevention", "language": "en" },
+    { "domain": "justice.gov", "tier": "tier0_official", "organization": "U.S. Department of Justice", "language": "en" },
+    { "domain": "supremecourt.gov", "tier": "tier0_official", "organization": "Supreme Court of the United States", "language": "en" },
+    { "domain": "state.gov", "tier": "tier0_official", "organization": "U.S. Department of State", "language": "en" },
+    { "domain": "apnews.com", "tier": "tier1_wire", "organization": "Associated Press", "language": "en" },
+    { "domain": "reuters.com", "tier": "tier1_wire", "organization": "Reuters", "language": "en" }
+  ]
+}

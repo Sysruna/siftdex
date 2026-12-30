@@ -24,7 +24,9 @@
   "mcpTools": [
     "siftdex_extract",
     "siftdex_index",
-    "siftdex_search"
+    "siftdex_search",
+    "siftdex_factscan_artifact",
+    "siftdex_factscan_search"
   ],
   "homepage": "https://www.sysruna.com/oss/siftdex"
 }
